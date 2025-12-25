@@ -1,0 +1,8 @@
+{
+  "name": "السامح موڤي - Al Sameh Movie",
+  "description": "تطبيق ذكي لتحليل شخصيتك السينمائية واقتراح الأفلام والمسلسلات بناءً على ذوقك الفريد باستخدام رمية الزهر.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
